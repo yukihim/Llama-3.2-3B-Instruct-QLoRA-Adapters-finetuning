@@ -1,0 +1,50 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Model files (too large for GitHub)
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+
+# Training outputs and checkpoints
+outputs/
+checkpoint-*/
+advanced_finetune_16bit/
+advanced_finetune_4bit/
+advanced_finetune_gguf/
+advanced_lora/
+grpo_saved_lora/
+Josuef663/
+unsloth_compiled_cache/
+
+# Logs
+*.log
+upload_log.txt
+gguf_upload.log
+upload_process.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Custom scripts with tokens (keep local only)
+# Uncomment if you want to exclude:
+# upload.py
+# simple_upload.py
+# upload_gguf_only.py

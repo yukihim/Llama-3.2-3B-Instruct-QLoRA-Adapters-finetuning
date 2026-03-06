@@ -1,0 +1,6 @@
+{
+  "remote.autoForwardPortsSource": "hybrid",
+  "remote.restoreForwardedPorts": true,
+  "notebook.cellFailureVisibility": "minimal",
+  "remote.SSH.connectTimeout": 60
+}
